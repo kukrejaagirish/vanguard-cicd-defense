@@ -23,23 +23,23 @@ VANGUARD aligns with **OWASP Top 10 CI/CD Security Risks** and enforces strict c
 
 ### 1. Interactive CLI Overview & Security Subsystems
 Below is the live operational CLI launcher verifying all defensive engines and active scanning modules:
-![VANGUARD CLI Overview](https://airtap.ai/files/blob_zUwEUwliyAXbbBwXO59E3W8gdNXE/screenshot1_cli_overview.png)
+[![VANGUARD CLI Overview](https://airtap.ai/files/blob_zUwEUwliyAXbbBwXO59E3W8gdNXE/screenshot1_cli_overview.png)](https://github.com/kukrejaagirish/vanguard-cicd-defense#1-interactive-cli-overview--security-subsystems)
 
 ### 2. GitHub Actions Workflow & Poisoned Pipeline Execution (PPE) Audit
 Deterministic detection of `pull_request_target` abuse, unpinned mutable action tags (`@v2`, `@master`), dangerous `write-all` GITHUB_TOKEN permissions, and unsanitized bash expression injections:
-![Workflow Audit Terminal Capture](https://airtap.ai/files/blob_YcIEOSwqKgOYmnkQ0VZoEiR8ZhI3/screenshot2_workflow_audit.png)
+[![Workflow Audit Terminal Capture](https://airtap.ai/files/blob_YcIEOSwqKgOYmnkQ0VZoEiR8ZhI3/screenshot2_workflow_audit.png)](https://github.com/kukrejaagirish/vanguard-cicd-defense#2-github-actions-workflow--poisoned-pipeline-execution-ppe-audit)
 
 ### 3. High-Entropy Secrets Sentinel & Token Defense
 Real-time regex and Shannon-entropy scanning detecting exposed AWS credentials, GitHub personal access tokens, Stripe API keys, and private webhook endpoints:
-![Secrets Sentinel Terminal Capture](https://airtap.ai/files/blob_C4UplKdQTfhV2Kkk9yC46tv3oA6K/screenshot3_secrets_sentinel.png)
+[![Secrets Sentinel Terminal Capture](https://airtap.ai/files/blob_C4UplKdQTfhV2Kkk9yC46tv3oA6K/screenshot3_secrets_sentinel.png)](https://github.com/kukrejaagirish/vanguard-cicd-defense#3-high-entropy-secrets-sentinel--token-defense)
 
 ### 4. Dependency Shield & Dependency Confusion Detector
 Auditing Python (`requirements.txt`) and Node.js (`package.json`) manifests against known typosquatting targets and private namespace hijacking risks:
-![Dependency Shield Terminal Capture](https://airtap.ai/files/blob_XgXxNXfLgXyT7KDFjOuzAhY8JyH9/screenshot4_dependency_shield.png)
+[![Dependency Shield Terminal Capture](https://airtap.ai/files/blob_XgXxNXfLgXyT7KDFjOuzAhY8JyH9/screenshot4_dependency_shield.png)](https://github.com/kukrejaagirish/vanguard-cicd-defense#4-dependency-shield--dependency-confusion-detector)
 
 ### 5. Unified Executive Threat Scorecard & SLSA Compliance Report
 Comprehensive security score aggregation calculating overall pipeline posture, OWASP CI/CD violation counts, and actionable remediation roadmaps:
-![Executive Threat Scorecard Terminal Capture](https://airtap.ai/files/blob_yOnflXKG54iaTPy04nLan3p316w5/scorecard.png)
+[![Executive Threat Scorecard Terminal Capture](https://airtap.ai/files/blob_yOnflXKG54iaTPy04nLan3p316w5/scorecard.png)](https://github.com/kukrejaagirish/vanguard-cicd-defense#5-unified-executive-threat-scorecard--slsa-compliance-report)
 
 ---
 
